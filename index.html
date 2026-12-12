@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Shrii Bouquets</title>
-<meta name="claude:search" content="Price menu for Shrii Bouquets, a handmade bouquet shop that takes orders through Instagram direct messages. Visitors scroll a warm ivory, rose-accented menu of rose, customised, chocolate, customised chocolate, Kinder Joy, photo and jewellery bouquets with sizes and prices in rupees, then tap a button to order on Instagram. Looks like a boutique florist's link-in-bio catalogue or a restaurant menu card.">
+<meta name="claude:search" content="Price menu for Shrii Bouquets, a handmade bouquet shop that takes orders through Instagram direct messages. Visitors scroll a warm ivory, rose-accented menu of rose, ribbon rose, customised, chocolate, customised chocolate, Kinder Joy, photo and jewellery bouquets with sizes and prices in rupees, then tap a button to order on Instagram. Looks like a boutique florist's link-in-bio catalogue or a restaurant menu card.">
 <meta name="theme-color" content="#faf5f0">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -438,11 +438,22 @@
     {
       id: "roses", name: "Rose Bouquet", icon: "rose",
       blurb: "Satin roses, hand-rolled, with a pearl-edged collar.",
-      images: ["img/rose-black.jpg", "img/rose.jpg"], tag: "Bestseller",
+      images: ["img/rose-black.jpg"], tag: "Bestseller",
       items: [
         { name: "Rose Bouquet", sub: "Flower colour and wrap colour of your choice", price: 500, feature: true }
       ],
       note: "Pick any flower colour and any wrapping colour. Same price."
+    },
+    {
+      id: "ribbon-roses", name: "Ribbon Rose Bouquet", short: "Ribbon Rose", icon: "rose",
+      blurb: "Hand-rolled ribbon roses in blush wrap with a pearl collar.",
+      images: ["img/rose.jpg"],
+      items: [
+        { name: "4 Roses", price: 300 },
+        { name: "8 Roses", price: 400 },
+        { name: "12 Roses", price: 550, pill: "Most loved" },
+        { name: "20 Roses", price: 800, pill: "Grand" }
+      ]
     },
     {
       id: "jewellery", name: "Jewellery Bouquet", icon: "gem",
